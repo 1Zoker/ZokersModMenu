@@ -1,54 +1,9 @@
 {
-  "id": "ZokersModMenu",
   "name": "ZokersModMenu",
-  "version_number": "2.1.1",
+  "version_number": "2.2.0",
   "website_url": "https://github.com/1Zoker/ZokersModMenu",
-  "description": "Press C or steammodded config to open Mod Menu",
+  "description": "Press C or use the Steamodded config tab to open the Mod Menu",
   "dependencies": [
-    "Steamodded-Steamodded-0.9.8"
-  ],
-  "categories": [
-    "Tools",
-    "Quality of Life",
-    "Gameplay"
-  ],
-  "author": "Zoker",
-  "license": "MIT",
-  "main_file": "ZokersModMenu.lua",
-  "features": [
-    "Press C or F1 anywhere to toggle menu (multiple access methods!)",
-    "Starting money customization ($0-$5000) with fast increment buttons",
-    "Starting hands/discards adjustment (1-25 / 0-25)",
-    "Hand size customization (1-50 cards)",
-    "Hand levels - set starting level for all poker hands (1-100)",
-    "Free rerolls toggle for unlimited shop refreshes",
-    "Joker slots modification (0-100)",
-    "Consumable slots adjustment (0-15)",
-    "Advanced deck builder with enhancements, seals, and editions",
-    "Starting joker selection (up to 30 copies each)",
-    "Starting voucher selection system (all vouchers available)",
-    "Give system - add money, cards, jokers, consumables, vouchers during runs",
-    "Smart card placement - hand during rounds, deck in shop",
-    "Deck save/load system with persistent storage",
-    "Comprehensive console commands (F7 key)",
-    "Modern UI with improved styling and colors",
-    "Hold-to-repeat functionality for fast value changes",
-    "Fixed menu toggle - no longer interferes with other menus",
-    "Fixed card format - uses correct Balatro IDs (H_2, S_A, etc.)",
-    "Fixed enhancement/seal cycling and saving",
-    "Legacy format conversion and full compatibility",
-    "Enhanced crash prevention and error handling",
-    "Multiple menu access keys for better accessibility"
-  ],
-  "installation_notes": [
-    "Requires Steamodded 0.9.8 (dependency will auto-install)",
-    "Place ZokersModMenu.lua in your Balatro mods folder", 
-    "Press C or F1 anywhere in game to toggle the customization menu",
-    "Alternative: Click Zoker's Menu button in pause menu",
-    "Menu won't close other game menus - proper toggle functionality",
-    "Use F7 console for advanced commands and precise control",
-    "Custom decks disabled by default - enable in main menu",
-    "Enable 'Give Items' before starting a run to use the give system"
-  ],
-  "changelog": "v2.1.1: Bug Fixes"
+    "Steamodded-Steamodded-26.1002.0"
+  ]
 }

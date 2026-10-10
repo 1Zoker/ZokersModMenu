@@ -2,6 +2,35 @@
 
 All notable changes to ZokersModMenu will be documented in this file.
 
+## [2.2.0] - 2026-10-10
+
+### Fixed
+- Starting Jokers / Vouchers / Tags and Give Consumable / Voucher / Tag showing no items. The menu used to save its current tab to the config file; if that tab belonged to a content mod that was later removed, the list stayed empty with no way to switch back. Menu position is no longer saved, and a missing tab falls back to the first one available.
+- Starting and given tags now take effect immediately (they were only added to the tag row before).
+- Starting and given vouchers no longer go through the shop purchase path, so they cannot change your money or remove the voucher on sale.
+- Custom deck cards are created the same way the game creates them (card numbering, seals, deck size).
+- The game speed is no longer temporarily set to 1000 while starting items are added.
+- Opening the menu from the Steamodded config tab no longer leaves the game paused.
+- The menu key no longer replaces another menu that is already open.
+
+### Changed
+- Item lists are read from the game instead of hard-coded lists, grouped into one tab per mod, using the in-game names.
+- Modded consumable types appear directly in the consumable type menu.
+- Typed stat values are limited to the documented ranges; Shift+click on - / + steps by 10.
+- The disable switch in the config tab is a standard toggle.
+- "Unlock" also updates the collection counts.
+- Old menu-state entries are removed from the saved config file.
+- Requires a current Steamodded (1.0 or newer).
+
+### Added
+- Right-click removes in every item list: starting items, the deck builder, and jokers, consumables, vouchers (with their effects undone) and tags you hold, from the Give lists. Shift+click still works.
+- Working console commands (see ConsoleUsageGuide.md).
+- Status line in the Give menus showing what was given.
+
+### Removed
+- Code that never ran: hooks on functions the game does not have (deck setup, pause menu button, shop and deck-view wrappers), the replaced run-info voucher view, and the old duplicate detection code.
+- The automatic name-prefix guessing, replaced by the game's own item names.
+
 ## [2.1.1] - 2025-06-19
 -Multiple Mods appear in Items menu now
 -Better formatting
