@@ -1,163 +1,97 @@
-# ZokersModMenu v2.1.1
+# ZokersModMenu v2.2.0
 
-The ultimate customization mod for Balatro. Modify everything: starting conditions, deck composition, items, money, ante scaling, and more. Give yourself any item during runs, build custom decks with multiple card variations, and start with any combination of jokers, vouchers, and tags.
+A customization menu for Balatro. Change your starting conditions, build a custom deck, pick starting jokers, vouchers and tags, and give yourself any item during a run. Modded content is picked up automatically.
 
-## 🆕 What's New in v2.1.1 (2025-06-19)
--Multiple Mods appear in Items menu now
--Better formatting
--Vouchers are being given now and actually applying
--Configurable keybind
--Pull Jokers from Collection Automatically
--Automatically remove prefixes of all added cards, jokers, items
--Added more Editions to cards
--Added Modded Consumables
+## What's New in v2.2.0
+- **Fixed empty item lists.** Starting Jokers/Vouchers/Tags and Give Consumable/Voucher/Tag could show no items after a content mod was removed. The menu no longer saves which tab it was on, and always falls back to a list that exists.
+- **Item lists come from the game itself.** Jokers, vouchers, tags and consumables are read from the game, with one tab per mod and proper in-game names.
+- **Vouchers apply cleanly.** Starting and given vouchers use the same path as a deck's built-in vouchers: no money spent, no shop voucher lost.
+- **Tags take effect.** Starting and given tags now trigger straight away (money, hand levels, booster packs).
+- **Right-click to remove.** Right-clicking an item in any list removes it: from your starting selection, your custom deck, or (in the Give lists) from what you hold in the run.
+- **Typed stat values are limited** to the ranges listed below, and Shift+click steps by 10.
+- **Console commands actually exist now** (see ConsoleUsageGuide.md).
+- Rewritten from about 6,300 lines to about 1,750, with the unused code removed.
 
-## v2.1.0
--Added Modded Support for Jokers, Vouchers, and Consumables
--Added Editions to Starting Jokers and Givable Jokers
--Added Colored Buttons to Editions, Enhancements, and Seals
--Removed common prefixes
--Fixed some bugs
-
-## v2.0.0
-- **Starting Tags System**: Select any tags to start your run with
-- **Mod Disable Toggle**: Enable/disable the mod from Steamodded config
-- **Enhanced Deck Builder**: Support for multiple cards with different enhancements/seals/editions
-- **Improved Stability**: Fixed crashes, errors, and compatibility issues
-- **Better UI**: Improved checkbox styling with proper enable/disable states
+See changelog.md for the full history.
 
 ## Features
 
-### 🎮 Complete Game Customization
-- **Starting Stats**: Money ($0-5000), Hands (1-25), Discards (0-25), Hand Size (1-50)
-- **Poker Hands**: Set starting level for all hands (1-100)
-- **Slots**: Joker slots (0-100), Consumable slots (0-15)
-- **Ante Scaling**: Modify blind chip requirements (1x, 1.5x, 2x, 3x, 5x)
-- **Free Rerolls**: Toggle unlimited shop rerolls
+### Starting Stats
+- Money ($0-5000), Hands (1-25), Discards (0-25), Hand Size (1-50)
+- Starting level for all poker hands (1-100)
+- Joker slots (0-100), Consumable slots (0-15)
+- Ante scaling for blind requirements (1x, 1.5x, 2x, 3x, 5x)
+- Click a value to type it, or use - / + (hold Shift for steps of 10)
 
-### 🃏 Advanced Deck Builder
-- **Multi-Enhancement Support**: Each card can have unique enhancement/seal/edition
-- **Card Properties**: 
-  - Enhancements: Bonus, Mult, Wild, Glass, Steel, Stone, Gold, Lucky
-  - Seals: Gold, Red, Blue, Purple
-  - Editions: Foil, Holographic, Polychrome
-- **Deck Templates**: Quick-create standard 52-card decks
-- **Visual Feedback**: Color-coded card counts show deck composition
+### Deck Builder
+- Each card can have its own enhancement, seal and edition
+- Enhancements: Bonus, Mult, Wild, Glass, Steel, Stone, Gold, Lucky
+- Seals: Gold, Red, Blue, Purple
+- Editions: Foil, Holographic, Polychrome
+- "Standard 52" builds a full deck using the current options
+- Colour-coded counts (Green, Gold, Orange, Red)
 
-### 🎁 Starting Items Selection
-- **Jokers**: Select up to 30 copies of any joker
-- **Vouchers**: Choose any vouchers to start with
-- **Tags**: Pick starting tags for strategic advantages
-- **Persistent Settings**: Items apply to new runs only
+### Starting Items
+- Jokers (any number of copies, with an edition including Negative)
+- Vouchers
+- Tags
+- Applied to new runs only; continued runs are left alone
 
-### 💰 Give System (During Runs)
-- **Money**: Add $10, $50, $100, $1000, or infinite money
-- **Cards**: Create any playing card with custom properties
-- **Jokers**: Instantly add any joker to your collection
-- **Consumables**: Give yourself Tarot, Planet, or Spectral cards
-- **Vouchers**: Apply voucher effects immediately
-- **Tags**: Add tags during gameplay
+### Give (during a run)
+- Money: $10, $50, $100, $1000, "infinite", or reset to $0
+- Playing cards with any enhancement, seal and edition (to hand during a round, otherwise to deck)
+- Jokers with any edition
+- Tarot, Planet, Spectral and modded consumable types
+- Vouchers and tags
+- Right-click any joker, consumable, voucher or tag in these lists to remove one you are holding. Removing a base-game voucher also undoes its effect (Hieroglyph and Petroglyph give back the hand/discard but leave the ante where it is); for vouchers from other mods the effect is only undone if that mod supports it.
 
-### 🔧 Advanced Features
-- **Mod Toggle**: Enable/disable from Steamodded config
-- **Multiple Access**: Press 'C' or use Steamodded config menu
-- **Smart Placement**: Cards go to hand/deck based on game state
-- **Console Commands**: Full scripting support via F7 console
-- **Unlock All**: Unlock all content without disabling achievements
+### Other
+- Free rerolls toggle
+- Unlock: unlocks and discovers all jokers, consumables, vouchers, decks, blinds and tags
+- Configurable menu key and a disable switch in the Steamodded config tab
+- Console commands for use with a console mod such as DebugPlus
 
 ## Installation
 
-1. Ensure Steamodded 0.9.8+ is installed
-2. Place `ZokersModMenu.lua` in your Balatro mods folder
-3. Launch Balatro and press 'C' or go to Steamodded config
+1. Install Steamodded (and Lovely, which it requires)
+2. Put the `ZokersModMenu` folder in your Balatro `Mods` folder, or install it with a Thunderstore mod manager
+3. Launch Balatro and press `C`
 
-## Usage Guide
+## Usage
 
-### Opening the Menu
-- Press `C` anywhere in game
-- Go to Steamodded config → ZokersModMenu → Open Mod Menu
-- Click "Zoker's Menu" in pause menu
+### Opening the menu
+- Press `C` in the main menu or during a run (press it again to close)
+- Or: Mods -> ZokersModMenu -> Config -> Open Mod Menu
+- The key can be changed in that same config tab
 
-### Key Features
-1. **Enable/Disable Mod**: Use checkbox in Steamodded config
-2. **Starting Stats**: Configure all starting conditions
-3. **Starting Items**: Select jokers, vouchers, and tags
-4. **Build Deck**: Create custom decks with varied cards
-5. **Give Items**: Enable to add items during runs
+### Main menu
+Each feature has a YES/NO switch at the bottom of the main menu. A feature's button is greyed out until its switch is on. The switches are locked while a run is in progress, so set them from the title screen.
 
-### Console Commands
-```lua
-cs_money(100)          -- Set starting money
-cs_hands(8)            -- Set starting hands
-cs_hand_size(12)       -- Set hand size
-cs_add_joker('j_joker')    -- Add joker to starting items
-cs_add_voucher('v_blank')  -- Add voucher
-cs_add_tag('tag_charm')    -- Add starting tag
-cs_unlock_all()        -- Unlock everything
-## Tips & Tricks
+- **Starting Stats / Starting Items / Custom Deck** take effect when you start a new run
+- **Give Items** must be switched on before starting a run to use the Give menu in it
+- **Free Rerolls** makes every shop reroll cost $0
 
-### Efficient Deck Building
-1. Set your desired enhancement/seal/edition before adding cards
-2. Use the Standard 52 button for quick deck creation
-3. Color coding shows card counts (Green→Gold→Orange→Red)
-4. Save different deck configurations for various playstyles
+### Item lists
+- Starting jokers: click to add a copy, right-click (or Shift+click) to remove one
+- Starting vouchers and tags: click to select, right-click to deselect
+- Give lists: click to give, right-click to remove one copy you are holding
+- If content mods are installed, each mod gets its own tab next to Vanilla
 
-### Smart Giving System
-1. Enable "Give Items" in main menu before starting a run
-2. Cards given in shop go to deck, during rounds go to hand
-3. Use Give Money for quick cash injections
-4. Give Jokers/Vouchers for instant power boosts
+### Deck builder
+1. Choose the enhancement, seal and edition
+2. Click a rank to add that card, right-click (or Shift+click) to remove it
+3. Switch "Custom Deck" to YES in the main menu and start a new run
 
-### Custom Deck Usage
-1. Build your deck in the deck builder
-2. Enable "Custom Deck" in main menu
-3. Start a new run to use your custom deck
-4. Your deck persists across sessions
-
-### Menu Access
-1. Press C for quick access (traditional method)
-2. Use pause menu button if keyboard shortcuts don't work
-3. Console command `cs_open()` always available as backup
-
-## Version History
-
-### v1.5.0 (2025-06-11)
-- **ADDED**: SteamModded Config as alternative menu access
-- **ENHANCED**: Crash prevention system with better error handling
-- **FIXED**: Metadata structure for improved mod loader compatibility
-- **IMPROVED**: Error recovery for edge cases and unexpected states
-- **UPDATED**: Documentation with multiple access methods
-
-### v1.4.8 (Previous)
-- Fixed menu toggle to work properly without closing other menus
-- Fixed card naming format to correct Balatro format
-- Fixed enhancement and seal cycling
-- Improved card giving logic
-- Fixed syntax errors and duplicate handlers
-
-[See changelog.md for complete version history]
+Keep at least one card of every suit in a custom deck.
 
 ## Support
 
-If you encounter issues:
-1. Check the console for error messages (F7)
-2. Verify Steamodded is properly installed
-3. Ensure mod files are in the correct directory
-4. Try disabling other mods to test compatibility
-5. Try both C and F1 keys to open the menu
-
-## Error Prevention (v1.5.0)
-The mod now includes enhanced error handling:
-- Graceful recovery from unexpected game states
-- Protection against nil reference errors
-- Safe fallbacks for missing dependencies
-- Improved compatibility with other mods
+If something goes wrong:
+1. Check that Steamodded is installed and up to date
+2. Try with other mods disabled to rule out a conflict
+3. Report it at https://github.com/1Zoker/ZokersModMenu/issues with the crash screen or log
 
 ## Credits
 
 - **Author**: Zoker
 - **Community**: Balatro modding community for testing and feedback
-
----
-
-*Customize your Balatro experience like never before! 🎲*
